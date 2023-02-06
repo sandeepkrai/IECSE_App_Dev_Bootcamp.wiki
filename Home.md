@@ -1,9 +1,9 @@
-# Welcome to the IECSE-App-Winter-Project-23 Wiki!
+# Welcome to the IECSE-App-Winter-Project-20 Wiki!
  
 We will be posting the links to all the tasks and resources here.
 # Wiki Overview
 
-[Home](https://github.com/skully-coder/IECSE-App-Winter-Project-23/wiki)
+[Home](https://github.com/skully-coder/IECSE-App-Winter-Project-20/wiki)
 
 ## Week 0
 * [Introduction-to-Git](https://github.com/skully-coder/IECSE-App-Winter-Project-20/wiki/Introduction-to-Git-and-GitHub)
