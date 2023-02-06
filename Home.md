@@ -1,4 +1,4 @@
-# Welcome to the IECSE-App-Winter-Project-20 Wiki!
+# Welcome to the IECSE-App-Dev-Bootcamp Wiki!
  
 We will be posting the links to all the tasks and resources here.
 # Wiki Overview
