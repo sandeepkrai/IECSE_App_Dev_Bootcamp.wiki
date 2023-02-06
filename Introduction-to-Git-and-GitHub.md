@@ -56,8 +56,8 @@ brew install git
 # Commands you'll need in this project
 >First, create a Github ID, then move on.
 
-- Clone the IECSE-App-Winter-Project-20 repository  
-```git clone https://github.com/skully-coder/IECSE-App-Winter-Project-20.git```
+- Clone the IECSE-App-Bootcamp 2023 repository  
+```git clone https://github.com/sandeepkrai/IECSE_App_Dev_Bootcamp/```
 
 - Create a branch  
 ```git checkout -b <branch-name>```
