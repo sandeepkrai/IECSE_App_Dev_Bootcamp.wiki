@@ -6,5 +6,5 @@
 * [Introduction-to-Git](https://github.com/sandeepkrai/IECSE_App_Dev_Bootcamp/wiki/Introduction-to-Git-and-GitHub)
 * [Flutter - Installation and Setup](https://github.com/sandeepkrai/IECSE_App_Dev_Bootcamp/wiki/Flutter---Installation-and-Setup)
 * [Dart & Object Oriented Programming](https://github.com/sandeepkrai/IECSE_App_Dev_Bootcamp/wiki/Dart-&-Object-Oriented-Programming)
-* [Task 0](https://github.com/sandeepkrai/IECSE_App_Dev_Bootcamp/wiki/)
+
 
