@@ -1,6 +1,6 @@
 # Widgets in Flutter 2
 
-Widgets in Flutter 1 - https://github.com/skully-coder/IECSE-App-Winter-Project-20/wiki/Widgets-in-Flutter-1
+Widgets in Flutter 1 - https://github.com/sandeepkrai/IECSE_App_Dev_Bootcamp/wiki/Widgets-in-Flutter-1
 
 This wiki page contains a list of commonly used widgets that you should know about.
 
