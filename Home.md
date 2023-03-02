@@ -12,5 +12,6 @@ We will be posting the links to all the tasks and resources here.
 * [Task-0](https://github.com/sandeepkrai/IECSE_App_Dev_Bootcamp/wiki/Task-0)
 
 ## Week 1
-[Widget in Flutter 1](https://github.com/sandeepkrai/IECSE_App_Dev_Bootcamp/wiki/Widgets-in-Flutter-1)
-[Wdget in Flutter 2](https://github.com/sandeepkrai/IECSE_App_Dev_Bootcamp/wiki/Widgets-in-Flutter-2)
+* [Assets and Packages in Flutter](https://github.com/sandeepkrai/IECSE_App_Dev_Bootcamp/wiki/Assets-and-Packages-in-Flutter)
+* [Widget in Flutter 1](https://github.com/sandeepkrai/IECSE_App_Dev_Bootcamp/wiki/Widgets-in-Flutter-1)
+* [Wdget in Flutter 2](https://github.com/sandeepkrai/IECSE_App_Dev_Bootcamp/wiki/Widgets-in-Flutter-2)
