@@ -9,5 +9,5 @@
 * [Task-0](https://github.com/sandeepkrai/IECSE_App_Dev_Bootcamp/wiki/Task-0)
 
 ## Week 1
-* [Assets and Packages in Flutter]()
+* [Assets and Packages in Flutter](https://github.com/sandeepkrai/IECSE_App_Dev_Bootcamp/wiki/Assets-and-Packages-in-Flutter)
 
