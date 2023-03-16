@@ -15,3 +15,4 @@
 
 # Week 2
 * [Navigation and Routing in Flutter](https://github.com/sandeepkrai/IECSE_App_Dev_Bootcamp/wiki/Navigation-And-Routing-In-Flutter)
+* [Widgets in Flutter 3](https://github.com/sandeepkrai/IECSE_App_Dev_Bootcamp/wiki/Widgets-In-Flutter---3)
