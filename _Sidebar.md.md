@@ -18,3 +18,4 @@
 * [Widgets in Flutter 3](https://github.com/sandeepkrai/IECSE_App_Dev_Bootcamp/wiki/Widgets-In-Flutter---3)
 
 # Week 3
+* [Introduction to HTTP](https://github.com/sandeepkrai/IECSE_App_Dev_Bootcamp/wiki/Introduction-to-HTTP)
