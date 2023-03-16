@@ -21,3 +21,4 @@
 * [Introduction to HTTP](https://github.com/sandeepkrai/IECSE_App_Dev_Bootcamp/wiki/Introduction-to-HTTP)
 * [Introduction to JSON](https://github.com/sandeepkrai/IECSE_App_Dev_Bootcamp/wiki/Introduction-to-JSON)
 * [Understanding the APIs](https://github.com/sandeepkrai/IECSE_App_Dev_Bootcamp/wiki/Understanding-APIs)
+* [Fetching Data from APIs](https://github.com/sandeepkrai/IECSE_App_Dev_Bootcamp/wiki/Fetching-Data-from-APIs-in-Dart)
